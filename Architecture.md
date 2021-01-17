@@ -12,6 +12,7 @@ Stepfunction as the entry point of this solution will accept the input as bellow
     "isCheck": bool,   
     "isInitial": bool,
     "notificationStack": string,
-    "isSync": bool
+    "isSync": bool,
+    "samePartiton": bool
 }
 ```
