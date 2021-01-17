@@ -5,11 +5,13 @@ This is a solution consisting of Lambda, Kinesis, Stepfunction, SQS, KMS, Secret
 Stepfunction as the entry point of this solution will accept the input as bellow:  
 ```
 {  
-    "sourceBucket": string,  
+    "sourceBucket": string, 
     "targetBucket": string, 
     "sourceRegion": string,   
     "targetRegion": string,   
     "isCheck": bool,   
-    "isInitial": bool,   
+    "isInitial": bool,
+    "notificationStack": string,
+    "isSync": bool
 }
 ```
