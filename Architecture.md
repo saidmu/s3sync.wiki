@@ -3,7 +3,7 @@ This is a solution consisting of Lambda, Kinesis, Stepfunction, SQS, KMS, Secret
 
 ## Entry Point
 Stepfunction as the entry point of this solution will accept the input as bellow:  
-`
+```
 {  
     "sourceBucket": string,  
     "targetBucket": string, 
@@ -11,5 +11,5 @@ Stepfunction as the entry point of this solution will accept the input as bellow
     "targetRegion": string,   
     "isCheck": bool,   
     "isInitial": bool,   
-}  
-`
+}
+```
